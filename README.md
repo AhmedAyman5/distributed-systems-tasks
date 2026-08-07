@@ -1,2 +1,3 @@
 # distributed-systems-tasks
-Distributed Systems tasks
+Publisher Subscriber
+Remote Procedure Call (RPC)
